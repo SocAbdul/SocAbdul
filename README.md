@@ -1,35 +1,42 @@
-# 👋 Hi there, I’m Abdullah Fasih(@SocAbdul)
+# Abdullah Fasih
 
-Welcome to my GitHub profile! I'm passionate about technology, data, and continuous learning. Here's a bit about me:
+**Barcelona · Data Science at UOC · Kinetic Mobiles · Multilingual AI for local commerce and digital inclusion**
 
-## 👀 I’m interested in...
-- 📊 Data Science & Machine Learning  
-- 📱 Mobile & Web Development  
-- 🧠 Artificial Intelligence  
-- 🧮 Mathematics & Algorithms  
-- 🛠️ Open Source Collaboration
+> So language is never the reason someone cannot get help.
 
-## 🌱 I’m currently learning...
-- Python for Data Science  
-- Linear Algebra, Statistics & Programming (UOC – Grado en Ciencia de Datos Aplicada)  
-- Software best practices (modularity, testing, documentation, etc.)
+I am a Data Science student at UOC and co-operator of **Kinetic Mobiles**, a mobile phone and repair shop by the Sagrada Família in Barcelona. Our shop has served customers for **15 years**, holds **203 Google reviews at 4.8/5**, and in 2026 handled **more than 1,000 repairs, more than 1,000 SOS cases and more than 2,000 phones sold**.
 
-## 💞️ I’m looking to collaborate on...
-- Data-driven projects  
-- Educational resources in tech  
-- Small apps or tools that solve real-life problems
+Every week I see the same problem from behind the counter: a traveller whose phone was stolen far from home, a customer who cannot explain the problem in Spanish or Catalan, a small business losing sales after closing time. I build **human-controlled multilingual AI agents** for that reality — people keep control of prices, refunds, payments and sensitive cases.
 
-## 📫 How to reach me...
-- ✉️ Email: abdullahfasih786@gmail.com  
-- 💼 LinkedIn: [linkedin.com/in/abdullahfasih](https://www.linkedin.com/in/abdullah-fasih-data)  
-- 🌐 Portfolio (coming soon)
+## Featured project
 
-## 😄 Pronouns:
-- He / Him
+### [Multilingual AI Agents for Local Commerce](https://github.com/SocAbdul/multilingual-ai-agents-local-commerce)
 
-## ⚡ Fun fact:
-- I run a phone shop, study data science, and code all at once — I love mixing tech with real-world hustle!
+An open toolkit grounded in real data:
 
----
+- **Barcelona Phone SOS Guide** — what to do in the first 30 minutes if your phone is lost, stolen or broken while travelling
+- **Small-Business AI Agent Playbook** — seven-day pilot, human-control matrix, safety rules and metrics
+- **Real datasets** — analysis of BANKING77 (13,083 customer-service queries, 77 intents) and an 800-utterance MASSIVE sample in eight languages, with reproducible download scripts
+- **Official statistics** — Sagrada Família and Barcelona tourism figures with sources and definitions
+- **Safe multilingual reply templates** and a tested Python triage engine
 
-> _"Keep learning. Keep building. Stay curious."_  
+## Why this combination is rare
+
+- **A real laboratory, not a slide deck.** A working shop with real queues, real tourists and real money at stake.
+- **Data science with deployment discipline.** Open datasets, official statistics, labelled evaluation, error rates and limitations stated plainly.
+- **Digital inclusion from lived experience.** Barcelona is a city of residents, migrants and millions of visitors. Technology should serve all three.
+- **Builder and operator.** I study the models, and I also answer the customer when the model must escalate.
+
+## Interests
+
+Data science · AI agents · multilingual NLP · local commerce · digital inclusion · open data · Barcelona
+
+## Looking for
+
+Mentors in AI, data science, retail technology and public policy · pilot partners among local shops, hotels and services · research collaboration on safe multilingual agents
+
+## Contact
+
+- Email: abdul@kineticmobiles.es
+- LinkedIn: [linkedin.com/in/abdullah-fasih-data](https://www.linkedin.com/in/abdullah-fasih-data)
+- Business: Kinetic Mobiles, Carrer de Cartagena 309, 08025 Barcelona
