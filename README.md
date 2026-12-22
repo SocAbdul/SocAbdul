@@ -4,11 +4,11 @@
 
 > So language is never the reason someone cannot get help.
 
-I am a Data Science student at UOC and co-operator of **Kinetic Mobiles**, a mobile phone and repair shop by the Sagrada Família in Barcelona. Our shop has served customers for **15 years**, holds **203 Google reviews at 4.8/5**, and in 2026 handled **more than 1,000 repairs, more than 1,000 SOS cases and more than 2,000 phones sold**.
+I am a Data Science student at UOC and co-operator of **Kinetic Mobiles**, a mobile phone and repair shop by the Sagrada Familia in Barcelona. Our shop has served customers for **15 years**, holds **203 Google reviews at 4.8/5**, and in 2026 handled **more than 1,000 repairs, more than 1,000 SOS cases and more than 2,000 phones sold**.
 
 Every week I see the same problem from behind the counter: a traveller whose phone was stolen far from home, a customer who cannot explain the problem in Spanish or Catalan, a small business losing sales after closing time. I build **human-controlled multilingual AI agents** for that reality — people keep control of prices, refunds, payments and sensitive cases.
 
-## Featured project
+## Featured projects
 
 ### [Multilingual AI Agents for Local Commerce](https://github.com/SocAbdul/multilingual-ai-agents-local-commerce)
 
@@ -19,6 +19,14 @@ An open toolkit grounded in real data:
 - **Real datasets** — analysis of BANKING77 (13,083 customer-service queries, 77 intents) and an 800-utterance MASSIVE sample in eight languages, with reproducible download scripts
 - **Official statistics** — Sagrada Família and Barcelona tourism figures with sources and definitions
 - **Safe multilingual reply templates** and a tested Python triage engine
+
+### [Barcelona Rent Affordability](https://github.com/SocAbdul/barcelona-rent-affordability)
+
+Official INCASÒL contract data for all 73 Barcelona neighbourhoods — not asking prices:
+
+- **€1,134.6/month** mean new-contract rent in 2025, up **64.9% since 2014**
+- With €2,200 net household income and the 30% rule, only **5 of 73 neighbourhoods** fit
+- Open calculator, reproducible code, Spanish guide for non-technical readers, honest limitations
 
 ## Why this combination is rare
 
@@ -33,7 +41,7 @@ Data science · AI agents · multilingual NLP · local commerce · digital inclu
 
 ## Looking for
 
-Mentors in AI, data science, retail technology and public policy · pilot partners among local shops, hotels and services · research collaboration on safe multilingual agents
+Mentors in AI, data science, retail technology and public policy · pilot partners among local shops, neighbourhood associations and digital-inclusion programmes
 
 ## Contact
 
