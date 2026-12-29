@@ -28,6 +28,14 @@ Official INCASÒL contract data for all 73 Barcelona neighbourhoods — not aski
 - With €2,200 net household income and the 30% rule, only **5 of 73 neighbourhoods** fit
 - Open calculator, reproducible code, Spanish guide for non-technical readers, honest limitations
 
+### [BCN SOS — Barcelona Essentials Map](https://github.com/SocAbdul/barcelona-essentials-map)
+
+One free map crossing four official Open Data BCN datasets — **3,113 points**, no sign-up:
+
+- **1,760 drinking fountains**, only **165 public toilets** (10.7 fountains per toilet), **620 free wifi points**, **568 climate shelters**
+- Tap «use my location» and get the nearest water, toilet, wifi and shelter with distance and directions
+- Reproducible download script, tested code, honest limitations, collaboration issues open
+
 ## Why this combination is rare
 
 - **A real laboratory, not a slide deck.** A working shop with real queues, real tourists and real money at stake.
