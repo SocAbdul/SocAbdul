@@ -4,9 +4,13 @@
 
 > So language is never the reason someone cannot get help.
 
-I am a Data Science student at UOC and co-operator of **Kinetic Mobiles**, a mobile phone and repair shop by the Sagrada Familia in Barcelona. Our shop has served customers for **15 years**, holds **203 Google reviews at 4.8/5**, and in 2026 handled **more than 1,000 repairs, more than 1,000 SOS cases and more than 2,000 phones sold**.
+I am a Data Science student at UOC and co-operator of **Kinetic Mobiles**, a mobile phone and repair shop by the Sagrada Familia in Barcelona. Our shop has served customers for **15 years**, holds **211 Google reviews at 4.8/5**, and in 2026 handled **more than 1,000 repairs, more than 1,000 SOS cases and more than 2,000 phones sold**.
 
 Every week I see the same problem from behind the counter: a traveller whose phone was stolen far from home, a customer who cannot explain the problem in Spanish or Catalan, a small business losing sales after closing time. I build **human-controlled multilingual AI agents** for that reality — people keep control of prices, refunds, payments and sensitive cases.
+
+## Portfolio
+
+**All 16 projects, with live demos and code, in Catalan, Spanish and English:** [socabdul.github.io/portafolio](https://socabdul.github.io/portafolio/)
 
 ## Featured projects
 
@@ -38,7 +42,9 @@ Official INCASÒL contract data for all 73 Barcelona neighbourhoods, not asking 
 
 ### [BCN SOS — Barcelona Essentials Map](https://github.com/SocAbdul/barcelona-essentials-map)
 
-One free map from four official Open Data BCN datasets: 1,760 drinking fountains, 165 public toilets, 620 free wifi points and 568 climate shelters. No sign-up.
+One free map crossing 21 official Open Data BCN layers: 12,369 points — drinking fountains, public toilets, free wifi, climate shelters, transport and pharmacies. CA/ES/EN, no sign-up.
+
+- **Try it:** [socabdul.github.io/barcelona-essentials-map](https://socabdul.github.io/barcelona-essentials-map/)
 
 ## Why this combination is rare
 
