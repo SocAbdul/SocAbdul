@@ -10,6 +10,13 @@ Every week I see the same problem from behind the counter: a traveller whose pho
 
 ## Featured projects
 
+### [ENTRE](https://github.com/SocAbdul/entre)
+
+A WhatsApp is not an agreement. Paste the message and ENTRE separates what was actually said, what is still missing, and what saying yes would cost. The reply is ready to copy. Nothing leaves the browser.
+
+- **Try it:** [socabdul.github.io/entre](https://socabdul.github.io/entre/)
+- No account. Spanish and English. Open the examples and it works immediately.
+
 ### [Multilingual AI Agents for Local Commerce](https://github.com/SocAbdul/multilingual-ai-agents-local-commerce)
 
 An open toolkit grounded in real data:
